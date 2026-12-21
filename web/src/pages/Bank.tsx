@@ -15,6 +15,7 @@ import {
   SelectContent,
   SelectItem,
   SelectTrigger,
+  SelectTriggerEndActions,
   SelectValue,
   Tabs,
   TabsContent,
@@ -160,6 +161,7 @@ function BookDialog(props: {
                   <Select value={r.account} onValueChange={(v) => set(i, { account: v })}>
                     <SelectTrigger>
                       <SelectValue placeholder="Choose account" />
+                      <SelectTriggerEndActions className="pl-2 pr-0" />
                     </SelectTrigger>
                     <SelectContent>
                       {props.accounts

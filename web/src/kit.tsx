@@ -224,6 +224,7 @@ import {
   SelectContent,
   SelectItem,
   SelectTrigger,
+  SelectTriggerEndActions,
   SelectValue,
 } from "@spacecorps/components/ui";
 
@@ -246,6 +247,7 @@ export function VatCodeSelect(props: {
     >
       <SelectTrigger aria-label="VAT code">
         <SelectValue placeholder="VAT code" />
+        <SelectTriggerEndActions className="pl-2 pr-0" />
       </SelectTrigger>
       <SelectContent>
         <SelectItem value="none">No VAT code</SelectItem>

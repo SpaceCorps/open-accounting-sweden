@@ -13,6 +13,7 @@ import {
   SelectContent,
   SelectItem,
   SelectTrigger,
+  SelectTriggerEndActions,
   SelectValue,
   type DataTableColumn,
   type DataTableRowAction,
@@ -271,6 +272,7 @@ export function InboxPage() {
           <Select value={status} onValueChange={setStatus}>
             <SelectTrigger style={{ minWidth: 160 }}>
               <SelectValue />
+              <SelectTriggerEndActions className="pl-2 pr-0" />
             </SelectTrigger>
             <SelectContent>
               <SelectItem value="all">All</SelectItem>
