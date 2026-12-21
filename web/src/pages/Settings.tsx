@@ -14,6 +14,7 @@ import {
   SelectContent,
   SelectItem,
   SelectTrigger,
+  SelectTriggerEndActions,
   SelectValue,
   type DataTableColumn,
 } from "@spacecorps/components/ui";
@@ -436,6 +437,7 @@ function UsersSection() {
                   <Select value={role} onValueChange={setRole}>
                     <SelectTrigger>
                       <SelectValue />
+                      <SelectTriggerEndActions className="pl-2 pr-0" />
                     </SelectTrigger>
                     <SelectContent>
                       <SelectItem value="admin">admin</SelectItem>

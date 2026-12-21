@@ -13,6 +13,7 @@ import {
   SelectContent,
   SelectItem,
   SelectTrigger,
+  SelectTriggerEndActions,
   SelectValue,
   Tabs,
   TabsContent,
@@ -229,6 +230,7 @@ function NewInvoice({
                 <Select value={customer} onValueChange={setCustomer}>
                   <SelectTrigger>
                     <SelectValue placeholder="Choose a customer" />
+                    <SelectTriggerEndActions className="pl-2 pr-0" />
                   </SelectTrigger>
                   <SelectContent>
                     {customers.map((c) => (
@@ -257,6 +259,7 @@ function NewInvoice({
                       <Select value={project} onValueChange={setProject}>
                         <SelectTrigger>
                           <SelectValue placeholder="Choose a project" />
+                          <SelectTriggerEndActions className="pl-2 pr-0" />
                         </SelectTrigger>
                         <SelectContent>
                           {priced.map((p) => (
@@ -299,6 +302,7 @@ function NewInvoice({
                   <Select value={vat} onValueChange={setVat}>
                     <SelectTrigger>
                       <SelectValue />
+                      <SelectTriggerEndActions className="pl-2 pr-0" />
                     </SelectTrigger>
                     <SelectContent>
                       <SelectItem value="25">25%</SelectItem>
@@ -460,6 +464,7 @@ function ViewInvoice({
               <Select value={printLang} onValueChange={(v) => setPrintLang(v as "sv" | "en")}>
                 <SelectTrigger aria-label="Invoice language" style={{ width: "9rem" }}>
                   <SelectValue />
+                  <SelectTriggerEndActions className="pl-2 pr-0" />
                 </SelectTrigger>
                 <SelectContent>
                   <SelectItem value="sv">Svenska</SelectItem>

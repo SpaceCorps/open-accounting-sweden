@@ -15,6 +15,7 @@ import {
   SelectContent,
   SelectItem,
   SelectTrigger,
+  SelectTriggerEndActions,
   SelectValue,
   Tabs,
   TabsContent,
@@ -241,6 +242,7 @@ function LogTimeDialog(props: {
                   <Select value={activity} onValueChange={setActivity}>
                     <SelectTrigger>
                       <SelectValue />
+                      <SelectTriggerEndActions className="pl-2 pr-0" />
                     </SelectTrigger>
                     <SelectContent>
                       {props.activities.map((a) => (
@@ -358,6 +360,7 @@ function RateFields(props: {
         <Select value={props.type} onValueChange={props.onType}>
           <SelectTrigger>
             <SelectValue />
+            <SelectTriggerEndActions className="pl-2 pr-0" />
           </SelectTrigger>
           <SelectContent>
             <SelectItem value="none">No rate</SelectItem>
@@ -746,6 +749,7 @@ function EditEntryDialog({
                     <Select value={activity} onValueChange={setActivity}>
                       <SelectTrigger>
                         <SelectValue />
+                        <SelectTriggerEndActions className="pl-2 pr-0" />
                       </SelectTrigger>
                       <SelectContent>
                         {activities.map((a) => (
@@ -1031,6 +1035,7 @@ export function TimePage({ me }: { me: Me }) {
           <Select value={project} onValueChange={setProject}>
             <SelectTrigger style={{ minWidth: 180 }}>
               <SelectValue />
+              <SelectTriggerEndActions className="pl-2 pr-0" />
             </SelectTrigger>
             <SelectContent>
               <SelectItem value="all">All projects</SelectItem>
@@ -1046,6 +1051,7 @@ export function TimePage({ me }: { me: Me }) {
           <Select value={activity} onValueChange={setActivity}>
             <SelectTrigger style={{ minWidth: 180 }}>
               <SelectValue />
+              <SelectTriggerEndActions className="pl-2 pr-0" />
             </SelectTrigger>
             <SelectContent>
               <SelectItem value="all">All activities</SelectItem>

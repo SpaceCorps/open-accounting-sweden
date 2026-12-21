@@ -14,6 +14,7 @@ import {
   SelectContent,
   SelectItem,
   SelectTrigger,
+  SelectTriggerEndActions,
   SelectValue,
   Tabs,
   TabsContent,
@@ -140,6 +141,7 @@ function NewDraftDialog({
                     <Select value={l.account} onValueChange={(v) => set(i, { account: v })}>
                       <SelectTrigger>
                         <SelectValue placeholder="Choose account" />
+                        <SelectTriggerEndActions className="pl-2 pr-0" />
                       </SelectTrigger>
                       <SelectContent>
                         {accounts.map((a) => (
@@ -264,6 +266,7 @@ function NewAccountDialog({
                 <Select value={kind} onValueChange={setKind}>
                   <SelectTrigger>
                     <SelectValue />
+                    <SelectTriggerEndActions className="pl-2 pr-0" />
                   </SelectTrigger>
                   <SelectContent>
                     <SelectItem value="T">Asset</SelectItem>
