@@ -1,8 +1,13 @@
-# open-accounting-sweden
+# open-accounting-sweden: self-hosted bookkeeping for Swedish companies
 
-Self-hostable, agentic-first bookkeeping for Swedish small companies (aktiebolag). It keeps the books and the receipts, and prepares every number and document needed for the statutory reports, so an agent (or a human) can review and submit them on time.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Status: pre-alpha](https://img.shields.io/badge/status-pre--alpha-orange)
+
+**Open-source bookkeeping (bokföring) for Swedish small companies (aktiebolag), self-hosted and agentic-first.** It keeps the books and the receipts, and prepares every number and document needed for the statutory reports, so an agent (or a human) can review and submit them on time.
 
 > Status: pre-alpha. Nothing here is tax or legal advice. The company owner stays legally responsible for the books and filings.
+
+[What works today](#what-works-today) · [Try it](#try-it) · [Web app](#web-app) · [Architecture](#architecture) · [Open questions](#open-questions)
 
 ## What works today
 
@@ -97,6 +102,14 @@ See section 7 of [the legal requirements report](docs/reports/legal-requirements
 2. Bolagsverket's requirements for submitting digital annual reports.
 3. BAS licensing for bundling the chart of accounts, and the SIE 4C record syntax.
 4. Every VAT box, payroll rate and deadline is marked unverified until the owner checks it against Skatteverket.
+
+## Related projects
+
+- [obop](https://github.com/SpaceCorps/obop): open-source business platform: accounting, CRM, sales and more
+- [TIC CLI](https://github.com/SpaceCorps/Tic-Cli): Swedish company data from the terminal
+- [Rutsa](https://github.com/SpaceCorps/rutsa): a private mileage log for the phone
+
+Built by [SpaceCorps](https://spacecorps.tech). More projects: [github.com/SpaceCorps](https://github.com/SpaceCorps).
 
 ## License
 
