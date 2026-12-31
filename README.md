@@ -1,5 +1,7 @@
 # open-accounting-sweden: self-hosted bookkeeping for Swedish companies
 
+> **DEPRECATED.** This project is no longer maintained. SpaceCorps now keeps its books, time tracking and invoices in [obop](https://github.com/SpaceCorps/obop), the open-source business platform. This repository is archived and stays online read-only.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Status: pre-alpha](https://img.shields.io/badge/status-pre--alpha-orange)
 
